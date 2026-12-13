@@ -108,7 +108,7 @@ a:hover>.arrow,.btn:hover .arrow{transform:translateX(3px)}
 .figure-tabs{display:flex;gap:6px}
 .figure-tabs button{border:1px solid rgba(255,255,255,.18);background:transparent;color:#d8e3dc;border-radius:999px;padding:5px 11px;font:500 .68rem var(--mono);letter-spacing:.08em;text-transform:uppercase;cursor:pointer;transition:background .15s,color .15s}
 .figure-tabs button[aria-pressed="true"]{background:var(--sand);border-color:var(--sand);color:var(--forest)}
-.figure-stage{position:relative;aspect-ratio:1.18/1}
+.figure-stage{position:relative;aspect-ratio:440/340}
 .figure-stage svg{position:absolute;inset:0;width:100%;height:100%;transition:opacity .45s ease,transform .45s ease}
 .figure-stage svg[hidden]{display:block;opacity:0;transform:scale(.97);pointer-events:none}
 .figure-caption{display:flex;justify-content:space-between;gap:16px;align-items:flex-end;border-top:1px solid rgba(255,255,255,.12);padding-top:14px;margin-top:8px}
@@ -409,3 +409,33 @@ body.locked{overflow:hidden}
 .about-link.dark h3{color:#fff}.about-link.dark p{color:rgba(255,255,255,.8)}.about-link.dark .eyebrow,.about-link.dark .arrow{color:var(--sand)}
 @media (max-width:960px){.chapters{grid-template-columns:1fr 1fr}.about-links{grid-template-columns:1fr}}
 @media (max-width:760px){.about-hero-grid{grid-template-columns:1fr;gap:28px}.about-photo{max-width:320px;transform:none}.chapters{grid-template-columns:1fr}}
+/* phone fixes */
+@media (max-width:860px){
+  .site-header.open{background:#f7f4ee}
+  .site-header.open .nav-links{background:#f7f4ee}
+  .group-title{flex-direction:column;align-items:flex-start;gap:4px}
+}
+@media (max-width:760px){.about-photo{margin-left:auto;margin-right:auto}}
+@media (max-width:620px){
+  .hero{padding-top:28px}
+  .status-pill{border-radius:16px;align-items:flex-start;line-height:1.45}
+  .status-pill .dot{margin-top:6px;flex:none}
+  .figure-card{padding:20px;border-radius:20px}
+  .steps{grid-template-columns:1fr}
+  .detail-hero{gap:24px}
+  .detail-hero .lead{margin-bottom:16px}
+  .pub{padding:20px}
+  .contact{border-radius:22px}
+}
+@media (max-width:420px){
+  .brand{font-size:.9rem;gap:8px}
+  .brand-mark{width:26px;height:26px}
+  .menu-toggle{padding:7px 11px}
+  h1{font-size:2.25rem}
+  .page-hero h1{font-size:2.15rem}
+  .card{padding:22px}
+  .card-media,.card-art{margin:-22px -22px 18px}
+  .chapter,.about-link{padding:20px}
+  .about-link{padding-bottom:44px}
+  .filters button{padding:7px 12px;font-size:.84rem}
+}

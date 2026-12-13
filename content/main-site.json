@@ -12,18 +12,6 @@
     {
       "label": "Blogs",
       "href": "blogs.html"
-    },
-    {
-      "label": "Publications",
-      "href": "publications.html"
-    },
-    {
-      "label": "Media",
-      "href": "media.html"
-    },
-    {
-      "label": "CV ↗",
-      "href": "media/docs/CV.pdf"
     }
   ],
   "theme": {

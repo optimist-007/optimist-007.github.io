@@ -1,372 +1,45 @@
-
 <!doctype html>
 <html lang="en">
 <head>
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none">
-<meta name="referrer" content="no-referrer">
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Project | Simran Sainand Revankar</title>
-<link rel="stylesheet" href="assets/research-readable.css?v=12">
-
-<style>
-#app .page-hero{padding-top:30px;padding-bottom:34px}
-#app .section{padding-top:30px;padding-bottom:34px}
-#app .section + .section{padding-top:24px}
-#app .split-callout{gap:22px}
-#app .dark-panel,#app .light-panel{padding:24px}
-#app .band.section{padding-top:30px;padding-bottom:34px}
-#app .hero-lead{margin-top:14px}
-
-@media(max-width:720px){
-  #app .page-hero{padding-top:24px;padding-bottom:28px}
-  #app .section,#app .band.section{padding-top:24px;padding-bottom:28px}
-}
-
-#app *{min-width:0}
-
-#app .project-hero h1,
-#app .project-question h2,
-#app .workflow-focus h3,
-#app .case-step h3,
-#app .evidence-row h2{
-  overflow-wrap:anywhere;
-  word-break:normal;
-  hyphens:auto;
-}
-
-#app .project-facts strong{
-  display:block;
-  max-width:100%;
-  overflow-wrap:anywhere;
-  line-height:1.45;
-}
-
-#app .project-facts>div{
-  grid-template-columns:minmax(72px,92px) minmax(0,1fr);
-}
-
-#app .case-step{overflow:hidden}
-#app .case-step>div,
-#app .workflow-focus{min-width:0}
-#app .workflow-focus{max-width:100%}
-#app .project-question h2{max-width:900px}
-
-.project-report-media{
-  padding:28px 0 32px;
-  border-top:1px solid var(--line);
-}
-
-.project-report-media .media-head{
-  display:grid;
-  grid-template-columns:220px minmax(0,1fr);
-  gap:32px;
-  align-items:start;
-  margin-bottom:14px;
-}
-
-.project-report-media .media-head p{
-  margin:0;
-  color:var(--muted);
-  max-width:620px;
-}
-
-.report-media-grid{
-  display:grid;
-  grid-template-columns:repeat(2,minmax(0,1fr));
-  gap:16px;
-}
-
-.report-media-card{
-  margin:0;
-  padding:14px;
-  border:1px solid var(--line);
-  background:rgba(255,255,255,.58);
-  overflow:hidden;
-}
-
-.report-media-card img{
-  width:100%;
-  height:clamp(240px,34vw,420px);
-  object-fit:contain;
-  display:block;
-  background:#f2f1ec;
-}
-
-.report-media-card figcaption{
-  margin-top:10px;
-  color:var(--muted);
-  font-size:.86rem;
-  line-height:1.55;
-}
-
-.report-media-grid.single{
-  grid-template-columns:minmax(0,760px);
-}
-
-@media(max-width:800px){
-  #app .project-facts>div{
-    grid-template-columns:1fr;
-    gap:4px;
-  }
-
-  .project-report-media .media-head,
-  .report-media-grid{
-    grid-template-columns:1fr;
-  }
-
-  .report-media-card img{
-    height:auto;
-    max-height:520px;
-  }
-}
-</style>
+<title>Project · Simran Sainand Revankar</title>
+<meta name="description" content="A research project by Simran Sainand Revankar.">
+<meta name="claude:search" content="A personal research website for a materials chemist, with a home page, projects, publications, writing and photos. Visitors read about thin-film and device research, open project pages and read notes. Warm paper background with deep green, clay and sand accents, serif headings and an interactive device diagram.">
+<meta name="author" content="Simran Sainand Revankar">
+<meta property="og:title" content="Project · Simran Sainand Revankar">
+<meta property="og:description" content="A research project by Simran Sainand Revankar.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#1f3a2f">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f3a2f'/%3E%3Crect x='14' y='38' width='36' height='6' rx='1.5' fill='%23c9a96e'/%3E%3Crect x='14' y='28' width='36' height='8' rx='1.5' fill='%23f7f4ee' opacity='.9'/%3E%3Crect x='14' y='20' width='36' height='6' rx='1.5' fill='%23b05f3f'/%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/inter-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css?v=3">
 </head>
-
-<body>
-
+<body data-page="project">
+<a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap nav">
-    <a class="brand" href="index.html">Simran Sainand Revankar</a>
-    <nav class="nav-links">
-      <a class="active" href="projects.html">Projects</a>
-      <a href="blogs.html">Blogs</a>
-      <a href="media/docs/CV.pdf">CV ↗</a>
-      <a class="creative-link" href="creative.html">Creative side ↗</a>
-    </nav>
-    <a class="menu-note" href="creative.html">Creative side ↗</a>
+    <a class="brand" href="index.html"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1f3a2f"/><rect x="7" y="19" width="18" height="3" rx=".8" fill="#c9a96e"/><rect x="7" y="14" width="18" height="4" rx=".8" fill="#f7f4ee" opacity=".92"/><rect x="7" y="10" width="18" height="3" rx=".8" fill="#b05f3f"/></svg><span>Simran Sainand Revankar</span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="siteNav"><span class="bars" aria-hidden="true"></span><span class="menu-label">Menu</span></button>
+    <nav class="nav-links" id="siteNav" aria-label="Main"><a href="index.html">Home</a><a href="about.html">About</a><a href="projects.html" aria-current="page">Projects</a><a href="blogs.html">Writing</a></nav>
   </div>
 </header>
+<main id="main">
 
-<main id="app">
-  <div class="wrap page-hero">
-    <div>
-      <a class="backlink" href="projects.html">← Back to projects</a>
-      <div class="eyebrow">Loading project</div>
-      <h1>Opening the research story…</h1>
+<div id="projectDetail"><div class="wrap page-hero"><div class="empty">Loading project…</div></div></div>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <p>© 2026 Simran Sainand Revankar · Materials chemist, Bengaluru</p>
+    <div class="footer-links">
+      <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=simrann.r16@gmail.com" target="_blank" rel="noopener">Email</a>
+      <a href="collaborate.html">Collaborate</a>
     </div>
   </div>
-</main>
-
-<script>
-const esc=v=>String(v??'').replace(/[&<>"]/g,c=>({
-  '&':'&amp;',
-  '<':'&lt;',
-  '>':'&gt;',
-  '"':'&quot;'
-}[c]));
-
-const slug=new URLSearchParams(location.search).get('slug');
-
-fetch('content/projects.json',{cache:'no-store'})
-.then(r=>r.json())
-.then(ps=>{
-  const p=ps.find(x=>x.slug===slug)||ps[0];
-  if(!p) throw new Error('No project');
-
-  document.title=p.title+' | Research';
-
-  // FIX: Keep stage titles on the left.
-  // The full description appears only in the right-hand detail panel.
-  const workflow=(p.workflow||[]).map((w,i)=>
-    '<button type="button" class="case-step '+
-    (i===0?'active':'')+
-    '" data-workflow-step="'+i+
-    '" aria-pressed="'+(i===0?'true':'false')+'">'+
-    '<span>'+esc(w.number||'')+'</span>'+
-    '<div><h3>'+esc(w.title||'')+'</h3></div>'+
-    '<b>↗</b></button>'
-  ).join('');
-
-  const skills=(p.skills||[])
-    .map(s=>'<span>'+esc(s)+'</span>').join('');
-
-  const reportMedia=(p.reportMedia||[])
-    .map(m=>
-      '<figure class="report-media-card">'+
-      '<img src="'+esc(m.src||'')+
-      '" alt="'+esc(m.alt||p.title||'Project report figure')+
-      '" loading="lazy">'+
-      '<figcaption>'+esc(m.caption||'Figure from project report')+
-      '</figcaption></figure>'
-    ).join('');
-
-  const reportGallery=reportMedia
-    ?'<section class="project-report-media">'+
-      '<div class="wrap">'+
-      '<div class="media-head">'+
-      '<div class="eyebrow">From the report</div>'+
-      '<p>Selected figures from the original academic report.</p>'+
-      '</div>'+
-      '<div class="report-media-grid '+
-      ((p.reportMedia||[]).length===1?'single':'')+'">'+
-      reportMedia+
-      '</div></div></section>'
-    :'';
-
-  const pub=p.publication||{};
-
-  const publication=pub.title
-    ?'<section class="project-evidence">'+
-      '<div class="wrap">'+
-      '<div class="eyebrow">Publication</div>'+
-      '<div class="evidence-row"><div>'+
-      '<h2>'+esc(pub.title)+'</h2>'+
-      '<p>'+esc(pub.journal||'')+
-      (pub.year?' · '+esc(pub.year):'')+
-      (pub.role?' · '+esc(pub.role):'')+
-      '</p></div>'+
-      (pub.link
-        ?'<a href="'+esc(pub.link)+
-         '" target="_blank" rel="noopener">View publication ↗</a>'
-        :'')+
-      '</div></div></section>'
-    :'';
-
-  document.getElementById('app').innerHTML=
-
-    '<div class="wrap page-hero project-hero">'+
-    '<div>'+
-    '<div class="eyebrow">'+esc(p.kicker||'Selected research')+'</div>'+
-    '<h1>'+esc(p.title)+'</h1>'+
-    '<p class="hero-lead">'+esc(p.summary||'')+'</p>'+
-    '</div>'+
-
-    '<div class="project-facts">'+
-    '<div><span>Status</span><strong>'+esc(p.status||'')+'</strong></div>'+
-    (p.type?'<div><span>Type</span><strong>'+esc(p.type)+'</strong></div>':'')+
-    (p.institution?'<div><span>Institution</span><strong>'+esc(p.institution)+'</strong></div>':'')+
-    (p.period?'<div><span>Period</span><strong>'+esc(p.period)+'</strong></div>':'')+
-    (p.system?'<div><span>System</span><strong>'+esc(p.system)+'</strong></div>':'')+
-    (p.dataset?'<div><span>Dataset</span><strong>'+esc(p.dataset)+'</strong></div>':'')+
-    (p.started?'<div><span>Started</span><strong>'+esc(p.started)+'</strong></div>':'')+
-    (p.role?'<div><span>Role</span><strong>'+esc(p.role)+'</strong></div>':'')+
-    '</div></div>'+
-
-    '<section class="project-question"><div class="wrap">'+
-    '<div class="eyebrow">'+esc(p.questionLabel||'Research question')+'</div>'+
-    '<h2>'+esc(p.question||'')+'</h2>'+
-    '</div></section>'+
-
-    '<section class="project-workflow"><div class="wrap">'+
-    '<div class="project-section-head">'+
-    '<div class="eyebrow">Research workflow</div>'+
-    '<p>Select a stage to bring it forward.</p>'+
-    '</div>'+
-
-    '<div class="workflow-interactive">'+
-    '<div class="case-steps">'+workflow+'</div>'+
-
-    '<aside class="workflow-focus" aria-live="polite">'+
-    '<span>'+esc((p.workflow||[])[0]?.number||'01')+'</span>'+
-    '<h3>'+esc((p.workflow||[])[0]?.title||'')+'</h3>'+
-    '<p>'+esc((p.workflow||[])[0]?.text||'')+'</p>'+
-    '</aside></div></div></section>'+
-
-    reportGallery+
-
-    '<section class="project-proof"><div class="wrap proof-grid">'+
-    '<div><div class="eyebrow">'+esc(p.skillsHeading||'Skills demonstrated')+'</div>'+
-    '<div class="proof-skills">'+skills+'</div>'+
-
-    (Array.isArray(p.plannedEvidence)&&p.plannedEvidence.length
-      ?'<div class="eyebrow reflection-label">Planned evidence</div>'+
-       '<div class="proof-skills">'+
-       p.plannedEvidence.map(x=>'<span>'+esc(x)+'</span>').join('')+
-       '</div>'
-      :'')+
-
-    '</div><div><div class="eyebrow">Outcome</div>'+
-    '<p>'+esc(p.outcome||'')+'</p>'+
-    '<div class="eyebrow reflection-label">What I took from it</div>'+
-    '<p>'+esc(p.reflection||'')+'</p>'+
-    '</div></div></section>'+
-
-    publication;
-
-  document.getElementById('app').addEventListener('click',e=>{
-    const step=e.target.closest('[data-workflow-step]');
-    if(!step)return;
-
-    const i=Number(step.dataset.workflowStep||0);
-    const item=(p.workflow||[])[i];
-    if(!item)return;
-
-    document.querySelectorAll('[data-workflow-step]')
-      .forEach(x=>{
-        x.classList.toggle('active',x===step);
-        x.setAttribute(
-          'aria-pressed',
-          x===step?'true':'false'
-        );
-      });
-
-    const panel=document.querySelector('.workflow-focus');
-
-    panel.querySelector('span').textContent=
-      item.number||String(i+1).padStart(2,'0');
-
-    panel.querySelector('h3').textContent=item.title||'';
-    panel.querySelector('p').textContent=item.text||'';
-
-    panel.classList.remove('pulse');
-    void panel.offsetWidth;
-    panel.classList.add('pulse');
-  });
-
-})
-.catch(()=>{
-  document.getElementById('app').innerHTML=
-    '<div class="wrap page-hero"><div>'+
-    '<div class="eyebrow">Project unavailable</div>'+
-    '<h1>This project page could not load.</h1>'+
-    '</div></div>';
-});
-</script>
-
-<script>
-(async function renderEditableSiteNav(){
-  try{
-    const r=await fetch(
-      'content/main-site.json?v='+Date.now(),
-      {cache:'no-store'}
-    );
-
-    if(!r.ok)return;
-
-    const d=await r.json();
-    const nav=Array.isArray(d.nav)?d.nav:[];
-    const host=document.querySelector('.nav-links')||
-      document.querySelector('.home-navlinks');
-
-    if(!host||!nav.length)return;
-
-    const current=location.pathname.split('/').pop()||'index.html';
-
-    host.innerHTML=nav.map(function(n){
-      const href=String(n.href||'');
-      const target=href.split('?')[0].split('#')[0];
-
-      const isActive=target===current||
-        (current==='index.html'&&(target===''||target==='/'));
-
-      const cls=(n.className||'')+(isActive?' active':'');
-
-      return '<a class="'+cls.trim()+
-        '" href="'+String(href)
-          .replace(/&/g,'&amp;')
-          .replace(/"/g,'&quot;')+
-        '">'+String(n.label||'')
-          .replace(/&/g,'&amp;')
-          .replace(/</g,'&lt;')
-          .replace(/>/g,'&gt;')+
-        '</a>';
-    }).join('');
-
-  }catch(e){}
-})();
-</script>
-
-<script src="assets/site-interactions.js?v=1" defer></script>
+</footer>
+<script src="assets/site.js?v=3" defer></script>
 </body>
 </html>
